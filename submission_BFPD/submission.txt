@@ -1,0 +1,54 @@
+ETL Pipeline Submission - Dicoding
+
+Project ini merupakan implementasi ETL Pipeline menggunakan Python.
+
+Struktur Project:
+
+submission_BFPD
+│
+├── main.py
+├── requirements.txt
+├── products.csv
+├── submission.txt
+├── google-sheets-api.json
+│
+├── utils
+│   ├── extract.py
+│   ├── transform.py
+│   └── load.py
+│
+└── tests
+    ├── test_extract.py
+    ├── test_transform.py
+    └── test_load.py
+
+
+Cara Menjalankan Project:
+
+1. Install semua dependency
+
+pip install -r requirements.txt
+
+
+2. Jalankan ETL Pipeline
+
+python3 main.py
+
+
+Output ETL:
+
+- Data akan diambil dari website fashion-studio.dicoding.dev
+- Data akan diproses pada tahap transform
+- Data akan disimpan dalam file products.csv
+
+
+Hasil Output:
+
+products.csv berisi data produk yang sudah dibersihkan dan siap digunakan.
+
+
+Testing:
+
+Testing dapat dijalankan menggunakan pytest
+
+pytest
